@@ -33,19 +33,19 @@ public:
         DSU dsu(n);
         vector<bool> ans;
         for (auto& req : requests) {
-            int u = req[0], v = req[1];
-            DSU tmp = dsu;
-            tmp.unite(u, v);
+            int u = dsu.find(req[0]), v = dsu.find(req[1]);
             bool ok = true;
             for (auto& res : restrictions) {
-                int uu = res[0], vv = res[1];
-                if (tmp.connected(uu, vv)) {
+                int x = dsu.find(res[0]);
+                int y = dsu.find(res[1]);
+                if ((x == u && y == v) ||
+                    (x == v && y == u)) {
                     ok = false;
                     break;
                 }
             }
             ans.push_back(ok);
-            if (ok) dsu = tmp;
+            if (ok) dsu.unite(u, v);
         }
         return ans;
     }
