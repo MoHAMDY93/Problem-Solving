@@ -17,7 +17,7 @@ public:
         count++;
         double tot = 0;
         for (int i=0; i<product.size(); i++) {
-            cout << mp[product[i]] << ' ' << amount[i] << '\n';
+            // cout << mp[product[i]] << ' ' << amount[i] << '\n';
             tot += mp[product[i]] * amount[i];
         }
         if (count % n == 0)
