@@ -2,7 +2,7 @@ class Cashier {
 private:
     unordered_map<int, int> mp;
     int discount;
-    int count{1};
+    int count{0};
     int n;
 public:
     Cashier(int n, int discount, vector<int>& products, vector<int>& prices) {
@@ -14,14 +14,14 @@ public:
     }
     
     double getBill(vector<int> product, vector<int> amount) {
-        // cout << discount << '\n';
+        count++;
         double tot = 0;
         for (int i=0; i<product.size(); i++) {
             cout << mp[product[i]] << ' ' << amount[i] << '\n';
             tot += mp[product[i]] * amount[i];
         }
-        if (count++ % n == 0)
-            return tot * ((100.0 - discount) / 100);
+        if (count % n == 0)
+            return tot * ((double)(100 - discount) / 100);
         return tot;
     }
 };
