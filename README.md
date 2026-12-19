@@ -7,6 +7,7 @@
 ## Array
 |  |
 | ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/MoHAMDY93/Problem-Solving/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2212-removing-minimum-and-maximum-from-array](https://github.com/MoHAMDY93/Problem-Solving/tree/master/2212-removing-minimum-and-maximum-from-array) |
 | [3219-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/MoHAMDY93/Problem-Solving/tree/master/3219-make-lexicographically-smallest-array-by-swapping-elements) |
 | [3870-minimum-moves-to-clean-the-classroom](https://github.com/MoHAMDY93/Problem-Solving/tree/master/3870-minimum-moves-to-clean-the-classroom) |
@@ -47,6 +48,7 @@
 | ------- |
 | [0115-distinct-subsequences](https://github.com/MoHAMDY93/Problem-Solving/tree/master/0115-distinct-subsequences) |
 | [0977-distinct-subsequences-ii](https://github.com/MoHAMDY93/Problem-Solving/tree/master/0977-distinct-subsequences-ii) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/MoHAMDY93/Problem-Solving/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -57,4 +59,8 @@
 | ------- |
 | [4245-count-commas-in-range](https://github.com/MoHAMDY93/Problem-Solving/tree/master/4245-count-commas-in-range) |
 | [4248-count-commas-in-range-ii](https://github.com/MoHAMDY93/Problem-Solving/tree/master/4248-count-commas-in-range-ii) |
+## Two Pointers
+|  |
+| ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/MoHAMDY93/Problem-Solving/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 <!---LeetCode Topics End-->
