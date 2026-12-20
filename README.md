@@ -8,6 +8,7 @@
 |  |
 | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/MoHAMDY93/Problem-Solving/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/MoHAMDY93/Problem-Solving/tree/master/2104-sum-of-subarray-ranges) |
 | [2212-removing-minimum-and-maximum-from-array](https://github.com/MoHAMDY93/Problem-Solving/tree/master/2212-removing-minimum-and-maximum-from-array) |
 | [3219-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/MoHAMDY93/Problem-Solving/tree/master/3219-make-lexicographically-smallest-array-by-swapping-elements) |
 | [3870-minimum-moves-to-clean-the-classroom](https://github.com/MoHAMDY93/Problem-Solving/tree/master/3870-minimum-moves-to-clean-the-classroom) |
@@ -63,4 +64,12 @@
 |  |
 | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/MoHAMDY93/Problem-Solving/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+## Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/MoHAMDY93/Problem-Solving/tree/master/2104-sum-of-subarray-ranges) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/MoHAMDY93/Problem-Solving/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
