@@ -20,10 +20,12 @@
 |  |
 | ------- |
 | [3219-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/MoHAMDY93/Problem-Solving/tree/master/3219-make-lexicographically-smallest-array-by-swapping-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/MoHAMDY93/Problem-Solving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Greedy
 |  |
 | ------- |
 | [2212-removing-minimum-and-maximum-from-array](https://github.com/MoHAMDY93/Problem-Solving/tree/master/2212-removing-minimum-and-maximum-from-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/MoHAMDY93/Problem-Solving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Linked List
 |  |
 | ------- |
@@ -31,6 +33,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/MoHAMDY93/Problem-Solving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3870-minimum-moves-to-clean-the-classroom](https://github.com/MoHAMDY93/Problem-Solving/tree/master/3870-minimum-moves-to-clean-the-classroom) |
 ## Bit Manipulation
 |  |
@@ -50,6 +53,7 @@
 | [0115-distinct-subsequences](https://github.com/MoHAMDY93/Problem-Solving/tree/master/0115-distinct-subsequences) |
 | [0977-distinct-subsequences-ii](https://github.com/MoHAMDY93/Problem-Solving/tree/master/0977-distinct-subsequences-ii) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/MoHAMDY93/Problem-Solving/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/MoHAMDY93/Problem-Solving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -72,4 +76,8 @@
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/MoHAMDY93/Problem-Solving/tree/master/2104-sum-of-subarray-ranges) |
+## Counting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/MoHAMDY93/Problem-Solving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
