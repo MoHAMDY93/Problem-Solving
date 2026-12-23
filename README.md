@@ -33,6 +33,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [2262-total-appeal-of-a-string](https://github.com/MoHAMDY93/Problem-Solving/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/MoHAMDY93/Problem-Solving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3870-minimum-moves-to-clean-the-classroom](https://github.com/MoHAMDY93/Problem-Solving/tree/master/3870-minimum-moves-to-clean-the-classroom) |
 ## Bit Manipulation
@@ -53,12 +54,14 @@
 | [0115-distinct-subsequences](https://github.com/MoHAMDY93/Problem-Solving/tree/master/0115-distinct-subsequences) |
 | [0977-distinct-subsequences-ii](https://github.com/MoHAMDY93/Problem-Solving/tree/master/0977-distinct-subsequences-ii) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/MoHAMDY93/Problem-Solving/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2262-total-appeal-of-a-string](https://github.com/MoHAMDY93/Problem-Solving/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/MoHAMDY93/Problem-Solving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0115-distinct-subsequences](https://github.com/MoHAMDY93/Problem-Solving/tree/master/0115-distinct-subsequences) |
 | [0977-distinct-subsequences-ii](https://github.com/MoHAMDY93/Problem-Solving/tree/master/0977-distinct-subsequences-ii) |
+| [2262-total-appeal-of-a-string](https://github.com/MoHAMDY93/Problem-Solving/tree/master/2262-total-appeal-of-a-string) |
 ## Math
 |  |
 | ------- |
