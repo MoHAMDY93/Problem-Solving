@@ -65,6 +65,7 @@
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/MoHAMDY93/Problem-Solving/tree/master/0319-bulb-switcher) |
 | [4245-count-commas-in-range](https://github.com/MoHAMDY93/Problem-Solving/tree/master/4245-count-commas-in-range) |
 | [4248-count-commas-in-range-ii](https://github.com/MoHAMDY93/Problem-Solving/tree/master/4248-count-commas-in-range-ii) |
 ## Two Pointers
@@ -83,4 +84,8 @@
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/MoHAMDY93/Problem-Solving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/MoHAMDY93/Problem-Solving/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
