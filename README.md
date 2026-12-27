@@ -56,6 +56,7 @@
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/MoHAMDY93/Problem-Solving/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2262-total-appeal-of-a-string](https://github.com/MoHAMDY93/Problem-Solving/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/MoHAMDY93/Problem-Solving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/MoHAMDY93/Problem-Solving/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -66,6 +67,7 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/MoHAMDY93/Problem-Solving/tree/master/0319-bulb-switcher) |
+| [3894-traffic-signal-color](https://github.com/MoHAMDY93/Problem-Solving/tree/master/3894-traffic-signal-color) |
 | [4245-count-commas-in-range](https://github.com/MoHAMDY93/Problem-Solving/tree/master/4245-count-commas-in-range) |
 | [4248-count-commas-in-range-ii](https://github.com/MoHAMDY93/Problem-Solving/tree/master/4248-count-commas-in-range-ii) |
 ## Two Pointers
@@ -88,4 +90,8 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/MoHAMDY93/Problem-Solving/tree/master/0319-bulb-switcher) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/MoHAMDY93/Problem-Solving/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
