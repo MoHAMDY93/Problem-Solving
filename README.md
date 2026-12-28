@@ -12,6 +12,7 @@
 | [2212-removing-minimum-and-maximum-from-array](https://github.com/MoHAMDY93/Problem-Solving/tree/master/2212-removing-minimum-and-maximum-from-array) |
 | [3219-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/MoHAMDY93/Problem-Solving/tree/master/3219-make-lexicographically-smallest-array-by-swapping-elements) |
 | [3870-minimum-moves-to-clean-the-classroom](https://github.com/MoHAMDY93/Problem-Solving/tree/master/3870-minimum-moves-to-clean-the-classroom) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/MoHAMDY93/Problem-Solving/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Union-Find
 |  |
 | ------- |
@@ -94,4 +95,8 @@
 |  |
 | ------- |
 | [3894-traffic-signal-color](https://github.com/MoHAMDY93/Problem-Solving/tree/master/3894-traffic-signal-color) |
+## Prefix Sum
+|  |
+| ------- |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/MoHAMDY93/Problem-Solving/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 <!---LeetCode Topics End-->
