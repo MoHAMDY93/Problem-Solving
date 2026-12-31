@@ -99,4 +99,8 @@
 |  |
 | ------- |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/MoHAMDY93/Problem-Solving/tree/master/3964-minimum-lights-to-illuminate-a-road) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/MoHAMDY93/Problem-Solving/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
